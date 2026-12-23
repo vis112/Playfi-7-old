@@ -1,0 +1,4 @@
+00000000000016b0 T Java_com_audia_dsp_AudiaDSP_nativeSet3D
+0000000000001790 T Java_com_audia_dsp_AudiaDSP_nativeSetMasterGain
+0000000000001620 T Java_com_audia_dsp_AudiaDSP_nativeSetSubBass
+0000000000001680 T Java_com_audia_dsp_AudiaDSP_nativeSetSurround

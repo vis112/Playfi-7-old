@@ -1,0 +1,10 @@
+Internal ctest changing into directory: /mnt/data/PlayFi-final-work/build
+Test project /mnt/data/PlayFi-final-work/build
+    Start 1: AudiaDSPUnitTests
+1/2 Test #1: AudiaDSPUnitTests ................   Passed    1.71 sec
+    Start 2: AudiaAudioMeasurementTests
+2/2 Test #2: AudiaAudioMeasurementTests .......   Passed    0.40 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   2.11 sec

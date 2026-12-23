@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="playfi_orange">#FFFF4C13</color>
+    <color name="playfi_black">#FF000000</color>
+    <color name="playfi_secondary_black">#FF0A0A0A</color>
+    <color name="playfi_card_surface">#FF101010</color>
+    <color name="playfi_elevated_surface">#FF181818</color>
+    <color name="playfi_white">#FFFFFFFF</color>
+    <color name="playfi_secondary_text">#FFB3B3B3</color>
+    <color name="playfi_muted_text">#FF777777</color>
+    <color name="playfi_border">#FF292929</color>
+    <color name="playfi_disabled">#FF555555</color>
+</resources>

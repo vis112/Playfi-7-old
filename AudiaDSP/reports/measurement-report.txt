@@ -1,0 +1,98 @@
+=== AudiaDSP Acoustic Measurement Tests ===
+
+--- 11-Band Equalizer Measurement Tests ---
+[PASS] kNumEqBands equals requested 11
+[PASS] Flat EQ band 0 (32 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 1 (46 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 2 (64 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 3 (128 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 4 (256 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 5 (512 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 6 (1000 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 7 (2000 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 8 (4000 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 9 (8000 Hz) delta = 0.0000 dB
+[PASS] Flat EQ band 10 (16000 Hz) delta = 0.0000 dB
+[PASS] EQ band 0 (32 Hz) +6 dB -> 6.00 dB, distant 8000 Hz -> 0.00 dB
+[PASS] EQ band 0 (32 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 0 (32 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 1 (46 Hz) +6 dB -> 6.00 dB, distant 8000 Hz -> 0.00 dB
+[PASS] EQ band 1 (46 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 1 (46 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 2 (64 Hz) +6 dB -> 6.00 dB, distant 8000 Hz -> 0.00 dB
+[PASS] EQ band 2 (64 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 2 (64 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 3 (128 Hz) +6 dB -> 6.00 dB, distant 8000 Hz -> 0.00 dB
+[PASS] EQ band 3 (128 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 3 (128 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 4 (256 Hz) +6 dB -> 6.00 dB, distant 8000 Hz -> 0.00 dB
+[PASS] EQ band 4 (256 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 4 (256 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 5 (512 Hz) +6 dB -> 6.00 dB, distant 32 Hz -> 0.02 dB
+[PASS] EQ band 5 (512 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 5 (512 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 6 (1000 Hz) +6 dB -> 6.00 dB, distant 32 Hz -> 0.00 dB
+[PASS] EQ band 6 (1000 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 6 (1000 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 7 (2000 Hz) +6 dB -> 6.00 dB, distant 32 Hz -> 0.00 dB
+[PASS] EQ band 7 (2000 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 7 (2000 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 8 (4000 Hz) +6 dB -> 6.00 dB, distant 32 Hz -> 0.00 dB
+[PASS] EQ band 8 (4000 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 8 (4000 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 9 (8000 Hz) +6 dB -> 6.00 dB, distant 32 Hz -> 0.00 dB
+[PASS] EQ band 9 (8000 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 9 (8000 Hz) -20 dB min -> -20.00 dB
+[PASS] EQ band 10 (16000 Hz) +6 dB -> 6.00 dB, distant 32 Hz -> 0.00 dB
+[PASS] EQ band 10 (16000 Hz) +20 dB max -> +20.00 dB
+[PASS] EQ band 10 (16000 Hz) -20 dB min -> -20.00 dB
+[PASS] All 11 bands combined +20 dB peak=0.9990 finite=1
+[PASS] All 11 bands combined -20 dB peak=0.0291 finite=1
+
+--- EQ / Bass Boost Independence Measurement Tests ---
+[PASS] EQ index 0 leaves Bass Boost at 32 Hz / 9.00 dB; output 1.89 dB
+[PASS] EQ index 1 leaves Bass Boost at 32 Hz / 9.00 dB; output 5.66 dB
+[PASS] EQ index 2 leaves Bass Boost at 32 Hz / 9.00 dB; output 9.43 dB
+
+--- Input Gain / EQ Preamp Measurement Test ---
+[PASS] Input Gain preamp PCM process succeeds
+[PASS] Input Gain with EQ disabled measures 6.00 dB
+
+--- Master Gain Range Measurements ---
+[PASS] Master Gain requested -20 dB, measured -20.00 dB
+[PASS] Master Gain requested +0 dB, measured +0.00 dB
+[PASS] Master Gain requested +20 dB, measured +20.00 dB
+
+--- Critical Bass Loudness & Vocal/Treble Preservation Test ---
+[PASS] Mono Sub Boost: 32Hz=+24.01dB, Vocal(1kHz)=+0.08dB, Treble(8kHz)=+0.00dB, Peak=0.2580
+
+--- Bass Transient / Vocal & Treble Stability Test ---
+[PASS] Bass burst changes vocal -0.11 dB, treble -0.05 dB, peak 0.935
+
+--- Multi-Band Sub/Bass Cleanliness & Smooth Parameter Sweep Test ---
+[PASS] Multi-band bass stack: 60Hz fund=0.945, THD=3.05%, maxStep=0.0074, peak=0.9782
+[PASS] Live bass EQ + BassBoost sweep max sample delta = 0.0083
+
+--- Bass & Treble Boost Measurement Tests ---
+[PASS] Mono sub boost (32 Hz low-pass): 32 Hz = +4.32 dB, 1000 Hz = -0.02 dB
+[PASS] TrebleBoost (5600 Hz): 10 kHz = +8.81 dB, 200 Hz = +0.02 dB
+
+--- Virtual 7.1 Binaural Measurements ---
+[PASS] Virtual 7.1 Spread changes virtual speaker azimuth rendering
+[PASS] Virtual 7.1 Volume changes rendered field level
+[PASS] Virtual 7.1 Distance changes binaural rendering
+[PASS] Mono source is accepted by the stereo binaural output path and remains bounded
+
+--- Reverb Impulse & Decay Measurement Tests ---
+[PASS] Reverb decay RMS: early=0.00095, mid=0.00000, late=0.000000, peak=0.800
+[PASS] Reverb 220 Hz wet-send HPF attenuates sub-bass in the reverb tail
+[PASS] Reverb Damping reduces 6.5 kHz HF tail naturally
+
+--- Stereo Positioning & Mono Measurement Tests ---
+[PASS] Stereo Center preserves equal L/R output
+[PASS] Stereo Left position isolates Left channel
+[PASS] Stereo Right position isolates Right channel
+[PASS] Stereo mode preserves independent channel separation
+[PASS] Mono mode produces true equal mono L/R signal
+
+Total measurement failures: 0

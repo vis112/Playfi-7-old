@@ -1,0 +1,6 @@
+{
+  "name": "PlayFi",
+  "description": "Lightweight native Android audio and video player with a clean white and purple design, adaptive portrait and landscape layouts, floating mini video player, PiP support, and low-resource playback architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
